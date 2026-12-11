@@ -4,7 +4,7 @@ autoService = "1.1.1"
 autoValue = "1.11.1"
 incapHelper = "1.0.0"
 junitJupiter = "6.1.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 nullaway = "0.14.4"
 
 # Versions used by build-logic
